@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "030f9e45be4e42bc54a02255",
+  "owner": "ysydkjm",
+  "repo": "page-969b4a5d31d7b3af3183d231",
+  "title": "clash verge官网中文",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "969b4a5d31d7b3af3183d231",
+      "a": "Pikachu",
+      "b": "clash verge官网中文",
+      "entity": "Pikachu",
+      "brand": "clash verge官网中文",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "b4a72fe15d1d853de76986301eec436d6a5de855cef90ce7630d1fc4f676c813",
+      "content": {
+        "primary_entity": "Pikachu",
+        "keyword1": "Pikachu",
+        "keyword2": "clash verge官网中文",
+        "content": {
+          "AI_CLIENTS_INTRO": "Windows、macOS、Android、iOS 对应客户端不同，按系统选择订阅导入方式。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐，对照设备客户端说明完成订阅导入，即可开始使用。",
+          "AI_CLOSING_TITLE": "按需选择套餐",
+          "AI_DESCRIPTION": "，Pikachu 提供基础版、旗舰版、团队版三档订阅，月付起步 ¥15，年付 ¥150 起。基础版适合单人轻量使用，旗舰版增加 IPLC 专线并支持 5 台设备，团队版面向多人协作与高流量场景。结合设备数量和每月流量消耗选择档位，再按客户端类型导入订阅，可以更顺畅地完成配置。",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量与订阅周期三个角度，快速判断适合的版本。",
+          "AI_FEATURES_TITLE": "选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备，旗舰版每月 300GB、5 台设备，团队版每月 1000GB、20 台设备。",
+          "AI_FEATURE_TEXT_2": "手机、平板、电脑分别安装对应客户端，在订阅页面粘贴链接即可完成节点导入。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付折算更省；基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850。",
+          "AI_FEATURE_TITLE_1": "套餐档位",
+          "AI_FEATURE_TITLE_2": "设备与客户端",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "先确认设备与流量需求，再完成订阅配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "Pikachu 提供多档海外加速订阅，覆盖基础到团队场景。按设备数量和每月流量选择版本，再依客户端说明导入订阅，即可在常见平台上使用。",
+          "AI_HERO_SUBTITLE": "多档订阅，按设备选择",
+          "AI_HIGHLIGHT_1": "三档订阅可选",
+          "AI_HIGHLIGHT_2": "基础版年付 ¥150",
+          "AI_HIGHLIGHT_3": "最多支持 20 台设备",
+          "AI_PLANS_INTRO": "对比三档套餐的流量、设备数与价格，选择匹配自身使用强度的版本。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与每月流量，在基础版、旗舰版、团队版之间选择档位。",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端要求，查看订阅导入说明是否匹配。",
+          "AI_STEP_TEXT_3": "在对应客户端中导入订阅链接，按文档完成配置并连接使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "Pikachu 订阅方案",
+          "AI_FAQ_ANSWER_1": "在 Pikachu 的套餐页面可以看到基础版、旗舰版和团队版的详细权益。基础版适合轻度使用，旗舰版适合有流媒体和游戏加速需求的用户，团队版支持更多设备和更高流量。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。设备数量按同时连接计算，切换设备时可先退出旧设备。",
+          "AI_FAQ_ANSWER_3": "年付比月付更划算。基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，相当于用约十个月的费用覆盖全年。",
+          "AI_FAQ_ANSWER_4": "在对应客户端的订阅管理界面粘贴订阅链接并更新，即可同步节点与配置。不同客户端的导入步骤以客户端文档为准。",
+          "AI_FAQ_ANSWER_5": "旗舰版包含 IPLC 专线游戏加速优化，普通线路节点池用于日常浏览。若主要使用游戏或实时应用，优先选择旗舰版或团队版。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "Pikachu 有哪些套餐可供选择？",
+          "AI_FAQ_QUESTION_2": "不同套餐支持几台设备同时使用？",
+          "AI_FAQ_QUESTION_3": "年付和月付价格有什么区别？",
+          "AI_FAQ_QUESTION_4": "如何在客户端导入订阅链接？",
+          "AI_FAQ_QUESTION_5": "哪种套餐适合游戏加速和流媒体？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "808c2bda2f8c4d7448fa96e36c3815835f2c299b94c1a875f493020e89a156d3",
+    "sitemap.xml": "65728f3951778ede4a988007facb58563dee07f55d50c2edf8e65e86030afdeb",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "2df4a6cc417be073b0cb5157f78ddd04382dc0760dcd13982e09aa30426417b1"
+}
